@@ -18,5 +18,6 @@ Disallow: /teaching/psyc336-2026-lec19
 Disallow: /teaching/psyc336-2026-lec20
 Disallow: /teaching/psyc336-2026-lec22
 Disallow: /teaching/psyc336-2026-grade-calculator
+Disallow: /teaching/psyc336-2026-final
 
 Sitemap: https://helenshiyang.github.io/sitemap.xml
